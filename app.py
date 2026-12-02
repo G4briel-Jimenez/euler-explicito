@@ -313,6 +313,17 @@ def ejecutar():
         position="hidden",
     )
 
+    def enlaces_del_indice():
+        st.html('<p class="euler-grupo">Estudio</p>')
+        st.page_link(pagina_inicio, icon=":material/home:", width="stretch")
+        st.page_link(pagina_teoria, icon=":material/menu_book:", width="stretch")
+        st.page_link(pagina_codigo, icon=":material/code:", width="stretch")
+        st.html('<p class="euler-grupo">Problemas</p>')
+        for orden, pagina in enumerate(paginas_problemas.values(), 1):
+            st.page_link(pagina, label=f"{orden:02d} · {pagina.title}", width="stretch")
+        st.html('<p class="euler-grupo">Síntesis</p>')
+        st.page_link(pagina_cierre, icon=":material/summarize:", width="stretch")
+
     with st.sidebar:
         st.html("""
             <div class="euler-marca">
@@ -321,15 +332,12 @@ def ejecutar():
             </div>
         """)
         with st.container(key="navegacion_app"):
-            st.html('<p class="euler-grupo">Estudio</p>')
-            st.page_link(pagina_inicio, icon=":material/home:", width="stretch")
-            st.page_link(pagina_teoria, icon=":material/menu_book:", width="stretch")
-            st.page_link(pagina_codigo, icon=":material/code:", width="stretch")
-            st.html('<p class="euler-grupo">Problemas</p>')
-            for orden, pagina in enumerate(paginas_problemas.values(), 1):
-                st.page_link(pagina, label=f"{orden:02d} · {pagina.title}", width="stretch")
-            st.html('<p class="euler-grupo">Síntesis</p>')
-            st.page_link(pagina_cierre, icon=":material/summarize:", width="stretch")
+            enlaces_del_indice()
+
+    with st.container(key="indice_compacto"):
+        with st.popover("Índice y ejercicios", icon=":material/menu_book:"):
+            with st.container(key="navegacion_compacta"):
+                enlaces_del_indice()
 
     pagina_actual.run()
 

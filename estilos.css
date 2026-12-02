@@ -122,6 +122,20 @@
   box-shadow: inset 3px 0 0 #cbb5ff;
 }
 
+.st-key-indice_compacto button {
+  background: #f4eefb;
+  border-color: #dcd0ef;
+  color: #4f3285;
+}
+
+.st-key-navegacion_compacta .euler-grupo {
+  color: #60449a;
+}
+
+.stApp:has([data-testid="stSidebar"][aria-expanded="true"]) .st-key-indice_compacto {
+  display: none;
+}
+
 .st-key-portada {
   padding: clamp(1.3rem, 2.8vw, 3.1rem);
   border: 1px solid #e0d7f0;
