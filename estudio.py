@@ -82,7 +82,6 @@ def inicio(pagina_teoria, primer_problema):
         for texto, nombre, mime in (
             ("Descargar informe PDF", "Informe_Euler_Explicito.pdf", "application/pdf"),
             ("Descargar notebook", "Euler_Explicito.ipynb", "application/x-ipynb+json"),
-            ("Descargar fuente LaTeX", "Informe_Euler_Explicito.tex", "application/x-tex"),
         ):
             st.download_button(
                 texto, (carpeta / nombre).read_bytes(), file_name=nombre,

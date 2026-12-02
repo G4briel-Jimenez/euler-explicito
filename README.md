@@ -5,10 +5,9 @@
 App en español para Métodos Numéricos II. Incluye introducción, objetivos, teoría
 con experimentos interactivos, implementación en Python, cinco ejercicios,
 discusión, conclusiones y referencias. La sección **Material de estudio**
-ofrece las tres descargas del proyecto.
+ofrece el informe en PDF y el notebook.
 
 - [Informe ampliado en PDF](material/Informe_Euler_Explicito.pdf).
-- [Fuente LaTeX para MiKTeX](material/Informe_Euler_Explicito.tex).
 - [Notebook ejecutado con los cinco ejercicios](material/Euler_Explicito.ipynb).
 
 ## Ejecutar en Windows
